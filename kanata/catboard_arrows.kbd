@@ -19,5 +19,5 @@
 )
 
 (deflayer left-command
-  left down up rght (multi lmet left) (multi lmet rght) pgup pgdn ret esc bspc del lmet
+  left down up rght home end pgup pgdn ret esc bspc del lmet
 )

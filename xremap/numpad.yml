@@ -5,13 +5,18 @@
 keymap:
   - name: "numpad"
     remap:
-      Alt-m: KP_0
-      Alt-comma: KP_1
-      Alt-period: KP_2
-      Alt-slash: KP_3
-      Alt-k: KP_4
-      Alt-l: KP_5
-      Alt-semicolon: KP_6
-      Alt-i: KP_7
-      Alt-o: KP_8
-      Alt-p: KP_9
+      Super-z: KP_0
+      Super-x: KP_1
+      Super-c: KP_2
+      Super-v: KP_3
+      Super-s: KP_4
+      Super-d: KP_5
+      Super-f: KP_6
+      Super-w: KP_7
+      Super-e: KP_8
+      Super-r: KP_9
+      Super-q: KP_Multiply
+      Super-t: KP_Subtract
+      Super-a: KP_Divide
+      Super-g: KP_Add
+      Super-b: KP_Enter

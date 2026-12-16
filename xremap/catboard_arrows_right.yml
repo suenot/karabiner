@@ -9,8 +9,8 @@ keymap:
       Super-k: Down
       Super-i: Up
       Super-l: Right
-      Super-u: Super-Left
-      Super-o: Super-Right
+      Super-u: Home
+      Super-o: End
       Super-p: Page_Up
       Super-semicolon: Page_Down
       Super-h: Return

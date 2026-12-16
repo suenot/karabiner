@@ -7,17 +7,17 @@
 )
 
 (defsrc
-  m , . / k l scln i o p ralt
+  z x c v s d f w e r q t a g b rmet
 )
 
 (defalias
-  ralt-layer (tap-hold-release 200 200 ralt (layer-while-held right-option))
+  rmet-layer (tap-hold-release 200 200 rmet (layer-while-held right-command))
 )
 
 (deflayer base
-  m , . / k l scln i o p @ralt-layer
+  z x c v s d f w e r q t a g b @rmet-layer
 )
 
-(deflayer right-option
-  kp0 kp1 kp2 kp3 kp4 kp5 kp6 kp7 kp8 kp9 ralt
+(deflayer right-command
+  kp0 kp1 kp2 kp3 kp4 kp5 kp6 kp7 kp8 kp9 kp* kp- kp/ kp+ kprt rmet
 )

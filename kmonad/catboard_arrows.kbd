@@ -15,5 +15,5 @@
 )
 
 (deflayer left-command
-  lft down up rght (tap-macro lmet lft) (tap-macro lmet rght) pgup pgdn ret esc bspc del lmet
+  lft down up rght home end pgup pgdn ret esc bspc del lmet
 )

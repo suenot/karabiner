@@ -11,10 +11,10 @@
 >#l:: Send "{Right}"
 
 ; home
->#u:: Send "#{Left}"
+>#u:: Send "{Home}"
 
 ; end
->#o:: Send "#{Right}"
+>#o:: Send "{End}"
 
 ; page_up
 >#p:: Send "{PgUp}"
